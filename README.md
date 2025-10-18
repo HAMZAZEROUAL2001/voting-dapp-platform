@@ -6,6 +6,15 @@
 [![Hardhat](https://img.shields.io/badge/Hardhat-Framework-yellow)](https://hardhat.org/)
 [![Medium](https://img.shields.io/badge/Medium-Article-black)](https://medium.com/@hamzazeroual2001)
 
+**🎯 Agile & DevOps Ready**
+
+[![Agile](https://img.shields.io/badge/Agile-Scrum-blue?logo=agile)](./AGILE-DEVOPS-IMPLEMENTATION.md)
+[![DevOps](https://img.shields.io/badge/DevOps-CI%2FCD-green?logo=devops)](./AGILE-DEVOPS-WSL.md)
+[![Sprint](https://img.shields.io/badge/Sprint-1%20Active-orange)](./.agile/sprints/sprint-1/planning.md)
+[![Tests](https://img.shields.io/badge/Tests-20%2B%20Passing-success)](./solidity-dapp/test/)
+[![Multi-Chain](https://img.shields.io/badge/Blockchain-Multi--Chain-purple)](./solidity-dapp/MULTI-CHAIN-DEPLOYMENT.md)
+[![Documentation](https://img.shields.io/badge/Docs-Complete-brightgreen)](./solidity-dapp/README-COMPLETE.md)
+
 ## 📋 Description
 
 Une plateforme de vote décentralisée complète construite avec Solidity, React et Node.js. Cette solution permet de créer et gérer des élections transparentes, sécurisées et vérifiables sur la blockchain Ethereum.
@@ -49,6 +58,38 @@ Une plateforme de vote décentralisée complète construite avec Solidity, React
 - Docker et Docker Compose
 - MetaMask (pour tests)
 - WSL2 (recommandé sur Windows)
+
+### 📚 Documentation Complète
+
+- 📖 **[Guide Complet](./solidity-dapp/README-COMPLETE.md)** - Documentation technique complète
+- ⚡ **[Quick Start](./solidity-dapp/QUICKSTART.md)** - Démarrage rapide
+- 🧪 **[Guide de Test](./solidity-dapp/TESTING-LOCAL.md)** - Tests locaux
+- 🌐 **[Multi-Chain](./solidity-dapp/MULTI-CHAIN-DEPLOYMENT.md)** - Déploiement multi-chaîne
+- 🎯 **[Agile Setup](./QUICKSTART-AGILE-DEVOPS.md)** - Workflow Agile/DevOps
+
+### 🎯 Workflow Agile/DevOps
+
+Ce projet intègre une infrastructure complète Agile et DevOps :
+
+#### Sprint Management
+```bash
+# Démarrer un nouveau sprint
+wsl bash -c "cd /mnt/d/cursor_projets && ./.devops/scripts/start-sprint.sh 1 'My sprint goal'"
+
+# Daily standup
+wsl bash -c "cd /mnt/d/cursor_projets && ./.devops/scripts/daily-standup.sh 1"
+
+# Vérifier le progrès
+wsl bash -c "cd /mnt/d/cursor_projets && ./.devops/scripts/check-sprint-progress.sh 1"
+```
+
+#### CI/CD Local
+```bash
+# Exécuter le pipeline CI complet
+wsl bash -c "cd /mnt/d/cursor_projets && ./.devops/scripts/local-ci.sh"
+```
+
+📊 **Sprint Actif** : Sprint 1 - "Setup Agile and DevOps infrastructure" (18 oct - 1er nov 2025)
 
 ### Installation Rapide
 
