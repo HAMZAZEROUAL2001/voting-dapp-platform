@@ -6,9 +6,17 @@
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",
-    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "test:multichain": "hardhat test test/MultiChainVotingSystem.test.js",
+    "deploy:local": "hardhat run scripts/deploy-local.js --network localhost",
     "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:multi": "hardhat run scripts/deploy-multi-chain.js",
+    "deploy:polygon": "hardhat run scripts/deploy-multi-chain.js --network polygon",
+    "deploy:bsc": "hardhat run scripts/deploy-multi-chain.js --network bsc",
+    "deploy:avalanche": "hardhat run scripts/deploy-multi-chain.js --network avalanche",
+    "verify:multi": "hardhat run scripts/verify-multichain.js",
+    "network:check": "hardhat run scripts/network-check.js",
     "node": "hardhat node",
+    "console:local": "hardhat console --network localhost",
     "coverage": "hardhat coverage"
   },
   "keywords": [
@@ -29,9 +37,11 @@
     "hardhat": "^2.26.3"
   },
   "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
     "@web3-react/core": "^8.2.3",
     "@web3-react/injected-connector": "^6.0.7",
     "bootstrap": "^5.3.8",
-    "react-bootstrap": "^2.10.10"
+    "react-bootstrap": "^2.10.10",
+    "dotenv": "^16.3.1"
   }
 }

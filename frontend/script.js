@@ -94,3 +94,4 @@ document.addEventListener('DOMContentLoaded', () => {
     // Charger les livres au démarrage
     loadBooks();
 });
+

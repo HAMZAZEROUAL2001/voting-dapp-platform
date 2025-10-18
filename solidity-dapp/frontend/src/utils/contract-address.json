@@ -1,3 +1,42 @@
 {
-  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+  "31337": {
+    "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "networkName": "Hardhat Local",
+    "isMultiChain": false
+  },
+  "1": {
+    "address": "",
+    "networkName": "Ethereum Mainnet",
+    "isMultiChain": true
+  },
+  "137": {
+    "address": "",
+    "networkName": "Polygon",
+    "isMultiChain": true
+  },
+  "56": {
+    "address": "",
+    "networkName": "Binance Smart Chain",
+    "isMultiChain": true
+  },
+  "43114": {
+    "address": "",
+    "networkName": "Avalanche",
+    "isMultiChain": true
+  },
+  "11155111": {
+    "address": "",
+    "networkName": "Sepolia Testnet",
+    "isMultiChain": true
+  },
+  "80001": {
+    "address": "",
+    "networkName": "Mumbai Testnet",
+    "isMultiChain": true
+  },
+  "97": {
+    "address": "",
+    "networkName": "BSC Testnet",
+    "isMultiChain": true
+  }
 }
