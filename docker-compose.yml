@@ -19,3 +19,4 @@ services:
       - ./frontend:/usr/share/nginx/html
     depends_on:
       - backend
+
